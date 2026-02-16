@@ -24,7 +24,7 @@ function PrivateLayout() {
 
   useEffect(() => {
     if (!isAuthenticated) {
-      navigate({ to: '/login' });
+      navigate({ to: '/signin' });
     }
   }, [isAuthenticated, navigate]);
 
