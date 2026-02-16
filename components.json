@@ -1,0 +1,21 @@
+{
+  "$schema": "https://shadcn.com/schema.json",
+  "style": "base-vega",
+  "rsc": false,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/styles/globals.css",
+    "baseColor": "slate",
+    "cssVariables": true
+  },
+  "iconLibrary": "lucide",
+  "rtl": false,
+  "aliases": {
+    "components": "@/components",
+    "utils": "@/shared/utils/classnames.utils",
+    "ui": "@/components/ui",
+    "lib": "@/shared/utils"
+  },
+  "registries": {}
+}

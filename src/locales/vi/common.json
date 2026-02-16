@@ -1,0 +1,52 @@
+{
+  "sidebar": {
+    "overview": "Tổng quan",
+    "analytics": "Phân tích",
+    "reports": "Báo cáo",
+    "insights": "Chuyên sâu",
+    "users": "Người dùng",
+    "settings": "Cài đặt",
+    "security": "Bảo mật",
+    "toggle": "Thu gọn thanh bên"
+  },
+  "userMenu": {
+    "lightTheme": "Giao diện sáng",
+    "darkTheme": "Giao diện tối",
+    "signOut": "Đăng xuất",
+    "currentTheme": "Chủ đề hiện tại: {{theme}}",
+    "userFallback": "Người dùng",
+    "emailFallback": "user@company.com"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "en": "Tiếng Anh",
+    "vi": "Tiếng Việt"
+  },
+  "theme": {
+    "light": "Sáng",
+    "dark": "Tối"
+  },
+  "error": {
+    "label": "Lỗi",
+    "title": "Đã xảy ra lỗi",
+    "message": "Đã xảy ra lỗi không mong đợi. Bạn có thể thử lại hoặc quay về bảng điều khiển.",
+    "routeMessage": "Đã xảy ra lỗi không mong đợi khi tải trang. Bạn có thể thử lại hoặc quay về bảng điều khiển.",
+    "unknown": "Lỗi không xác định",
+    "tryAgain": "Thử lại",
+    "backHome": "Quay về trang chủ",
+    "showDetails": "Hiển thị chi tiết",
+    "hideDetails": "Ẩn chi tiết",
+    "detailsTitle": "Chi tiết lỗi",
+    "copy": "Sao chép",
+    "copied": "Đã sao chép!"
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "message": "Trang bạn đang tìm không tồn tại hoặc đã được di chuyển.",
+    "back": "Quay về bảng điều khiển"
+  },
+  "app": {
+    "name": "Bảng điều khiển sản phẩm",
+    "loading": "Đang tải..."
+  }
+}

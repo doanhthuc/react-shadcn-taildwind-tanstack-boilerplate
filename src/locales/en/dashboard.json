@@ -1,0 +1,32 @@
+{
+  "overview": {
+    "kicker": "Overview",
+    "title": "Dashboard"
+  },
+  "range": {
+    "week": "7 days",
+    "month": "30 days"
+  },
+  "stats": {
+    "revenue": "Revenue",
+    "activeUsers": "Active users",
+    "churn": "Churn",
+    "loading": "—"
+  },
+  "chart": {
+    "title": "Revenue by day",
+    "subtitle": "Estimated trend over the selected period",
+    "loading": "Loading data..."
+  },
+  "actions": {
+    "notify": "Notify",
+    "notifyTooltip": "Send a test notification",
+    "releaseNotes": "Release notes",
+    "releaseNotesTooltip": "Open release notes",
+    "toastTitle": "Update queued",
+    "toastBody": "We'll notify you when the report is ready.",
+    "dialogTitle": "Release notes",
+    "dialogBody": "New filters for analytics, faster dashboard loading, and improved i18n coverage.",
+    "dialogClose": "Close"
+  }
+}

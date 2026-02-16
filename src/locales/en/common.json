@@ -1,0 +1,52 @@
+{
+  "sidebar": {
+    "overview": "Overview",
+    "analytics": "Analytics",
+    "reports": "Reports",
+    "insights": "Insights",
+    "users": "Users",
+    "settings": "Settings",
+    "security": "Security",
+    "toggle": "Toggle sidebar"
+  },
+  "userMenu": {
+    "lightTheme": "Light theme",
+    "darkTheme": "Dark theme",
+    "signOut": "Sign out",
+    "currentTheme": "Current theme: {{theme}}",
+    "userFallback": "User",
+    "emailFallback": "user@company.com"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "vi": "Vietnamese"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "error": {
+    "label": "Error",
+    "title": "Something went wrong",
+    "message": "An unexpected error occurred. You can try again or return to the dashboard.",
+    "routeMessage": "An unexpected error occurred while loading this page. You can try again or return to the dashboard.",
+    "unknown": "Unknown error",
+    "tryAgain": "Try again",
+    "backHome": "Back to home",
+    "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "detailsTitle": "Error details",
+    "copy": "Copy",
+    "copied": "Copied!"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "message": "The page you are looking for doesn't exist or has been moved.",
+    "back": "Back to dashboard"
+  },
+  "app": {
+    "name": "Product Dashboard",
+    "loading": "Loading..."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "overview": {
+    "kicker": "Tổng quan",
+    "title": "Bảng điều khiển"
+  },
+  "range": {
+    "week": "7 ngày",
+    "month": "30 ngày"
+  },
+  "stats": {
+    "revenue": "Doanh thu",
+    "activeUsers": "Người dùng hoạt động",
+    "churn": "Tỷ lệ churn",
+    "loading": "—"
+  },
+  "chart": {
+    "title": "Doanh thu theo ngày",
+    "subtitle": "Xu hướng ước tính theo khoảng thời gian đã chọn",
+    "loading": "Đang tải dữ liệu..."
+  },
+  "actions": {
+    "notify": "Thông báo",
+    "notifyTooltip": "Gửi thông báo thử",
+    "releaseNotes": "Ghi chú phát hành",
+    "releaseNotesTooltip": "Mở ghi chú phát hành",
+    "toastTitle": "Đã xếp hàng cập nhật",
+    "toastBody": "Chúng tôi sẽ thông báo khi báo cáo sẵn sàng.",
+    "dialogTitle": "Ghi chú phát hành",
+    "dialogBody": "Bổ sung bộ lọc mới cho phân tích, tăng tốc tải bảng điều khiển và cải thiện bản dịch.",
+    "dialogClose": "Đóng"
+  }
+}
